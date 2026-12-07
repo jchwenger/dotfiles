@@ -1,3 +1,6 @@
-Ignoring vim temp files
+# Ignoring vim temp files
 *.swp
 *.swo
+
+# MacOS
+**/.DS_Store
