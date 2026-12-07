@@ -64,6 +64,10 @@ ln -s ~/dotfiles/.tmux.conf ~/.config/tmux/tmux.conf
 # tmux tpm
 # https://github.com/tmux-plugins/tpm
 git clone https://github.com/tmux-plugins/tpm ~/.config/tmux/plugins/tpm
+~/.config/tmux/plugins/tmux-powerline/generate_config.sh
+mv ~/.config/tmux-powerline/config.sh.default ~/.config/tmux-powerline/config.sh
+vim -u None -i None -Es '%s/TMUX_POWERLINE_THEME="default"/TMUX_POWERLINE_THEME="my-theme"/' '+x' ~/.config/tmux-powerline/config.sh
+ln -s ~/dotfiles/tmux-powerline/themes ~/.config/tmux-powerline/
 
 # git
 # ---
