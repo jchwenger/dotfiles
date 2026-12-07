@@ -1,0 +1,77 @@
+{
+    "shortcuts": [
+        {
+            "command": "notebook:render-all-markdown",
+            "keys": [
+                "Ctrl F7"
+            ],
+            "macKeys": [
+                "Cmd F7"
+            ],
+            "selector": "[data-jp-code-runner]",
+            "args": {}
+        },
+        {
+            "command": "notebook:run-all-above",
+            "keys": [
+                "Ctrl F8"
+            ],
+            "macKeys": [
+                "Cmd F8"
+            ],
+            "selector": "[data-jp-code-runner]",
+            "args": {}
+        },
+        {
+            "command": "notebook:run-all-cells",
+            "keys": [
+                "Ctrl F9"
+            ],
+            "macKeys": [
+                "Cmd F9"
+            ],
+            "selector": "[data-jp-code-runner]",
+            "args": {}
+        },
+        {
+            "command": "notebook:run-all-below",
+            "keys": [
+                "Ctrl F10"
+            ],
+            "macKeys": [
+                "Cmd F10"
+            ],
+            "selector": "[data-jp-code-runner]",
+            "args": {}
+        },
+        {
+            "command": "notebook:restart-run-all",
+            "keys": [
+                "Ctrl F11"
+            ],
+            "macKeys": [
+                "Cmd F11"
+            ],
+            "selector": "[data-jp-code-runner]",
+            "args": {}
+        },
+        {
+            "command": "notebook:clear-all-cell-outputs",
+            "keys": [
+                "Ctrl F12"
+            ],
+            "macKeys": [
+                "Cmd F12"
+            ],
+            "selector": "[data-jp-code-runner]",
+            "args": {}
+        },
+        {
+            "command": "fileeditor:markdown-preview",
+            "keys": [
+                "Cmd Shift V"
+            ],
+            "selector": "body"
+        }
+    ]
+}
