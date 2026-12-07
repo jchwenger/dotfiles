@@ -123,6 +123,10 @@ npm i @tensorflow/tfjs-node # https://github.com/tensorflow/tfjs/tree/master/tfj
 npm i -g ijavascript # the jupyter node kernel
 ijsinstall
 
+# add personal shortcuts
+mkdir -p ~/.jupyter/lab/user-settings/@jupyterlab/shortcuts-extension/
+ln -s shortcuts.jupyterlab-settings ~/.jupyter/lab/user-settings/@jupyterlab/shortcuts-extension/
+
 # jax & trax
 # ---
 # https://github.com/google/jax
