@@ -96,6 +96,10 @@ echo '*.doc  diff=doc' >> ~/.config/git/attributes
 
 git config --global diff.wordDiff true
 
+# jupyter
+# -------
+mkdir -p "$HOME/.jupyter/lab/user-settings/@jupyterlab/shortcuts-extension/"
+ln -s "$HOME/dotfiles/shortcuts.jupyterlab-settings" "$HOME/.jupyter/lab/user-settings/@jupyterlab/shortcuts-extension/"
 
 # -----------------------
 source ~/.zshrc
