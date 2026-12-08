@@ -29,9 +29,6 @@ rustup component add rust-src rustfmt-preview rust-analysis
 # https://www.karltarvas.com/macos-remap-a-key/
 # place com.ldaws.CapsLockEscapeSwap.plist into ~/Library/LaunchAgents/ 
 
-# uv (python) https://docs.astral.sh/uv/
-curl -LsSf https://astral.sh/uv/install.sh | sh
-
 # codex
 curl -fsSL https://chatgpt.com/codex/install.sh | sh
 

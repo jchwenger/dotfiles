@@ -8,6 +8,9 @@ sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/too
 # https://brew.sh/
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 
+# uv (python) https://docs.astral.sh/uv/
+curl -LsSf https://astral.sh/uv/install.sh | sh
+
 # symlinking
 ln -fs  ~/dotfiles/.vimrc ~/.vimrc
 
@@ -15,9 +18,15 @@ ln -fs  ~/dotfiles/.vimrc ~/.vimrc
 # https://github.com/neovim/neovim/wiki/Installing-Neovim
 mkdir ~/.config/nvim
 touch ~/.config/nvim/init.vim
+echo '" use custom env with pynvim (for UltiSnip etc)'  >> ~/.config/nvim/init.vim
+echo 'let g:python3_host_prog = expand("~/.local/share/nvim/py3venv/bin/python")'  >> ~/.config/nvim/init.vim
 echo 'set runtimepath^=~/.vim runtimepath+=~/.vim/after' >> ~/.config/nvim/init.vim
 echo 'let &packpath = &runtimepath' >> ~/.config/nvim/init.vim
 echo 'source ~/.vimrc' >> ~/.config/nvim/init.vim
+
+# python env with pynvim for neovim (python3_host_prog above), requires uv
+uv venv ~/.local/share/nvim/py3venv --python python3
+uv pip install --python ~/.local/share/nvim/py3venv/bin/python pynvim
 
 # fixes for oh-my-zsh
 
