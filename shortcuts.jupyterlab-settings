@@ -72,6 +72,11 @@
                 "Cmd Shift V"
             ],
             "selector": "body"
+        },
+        {
+          "command": "toc:run-cells",
+          "keys": ["Ctrl Alt Enter"],
+          "selector": ".jp-Notebook.jp-mod-commandMode"
         }
     ]
 }
