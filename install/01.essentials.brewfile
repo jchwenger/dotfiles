@@ -65,6 +65,8 @@ cask "scribus"
 
 cask "skim" # pdf reader, https://skim-app.sourceforge.io/
 
+cask "microsoft-onenote"
+
 # music & video
 
 cask "vlc" # https://www.videolan.org
@@ -97,6 +99,7 @@ brew "ollama" # Ollama https://ollama.com/
 brew "hf" # https://huggingface.co/docs/huggingface_hub/guides/cli
 
 # android
+
 cask "android-platform-tools" # https://formulae.brew.sh/cask/android-platform-tools
 brew "scrcpy" # Screen Copy (Android screen) https://github.com/Genymobile/scrcpy
 
